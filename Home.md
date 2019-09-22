@@ -1,1 +1,1 @@
-Stupéfix! est une **Harry Potter** du célèbre jeu Bang!.
+Stupéfix! est une version **Harry Potter** du célèbre jeu Bang!.
