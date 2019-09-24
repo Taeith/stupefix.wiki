@@ -1,5 +1,3 @@
-Stupéfix! est une version **Harry Potter** du célèbre jeu Bang!.
+Stupéfix! est une version **Harry Potter** du célèbre jeu de société Bang!.
 
-Le jeu est disponible en deux versions : Stupéfix! Wanted (2017) et Stupéfix! Battle at Hogwarts (2019). La première version est une copie conforme du jeu original pour les joueurs fans de la mécanique de Wanted.
-
-Le jeu à été traduit en tchèque en 2017 et en anglais en 2018.
+Il est disponible en Français depuis 2016, en Tchèque depuis 2017 et en 2019 depuis 2019.
